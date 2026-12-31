@@ -1,6 +1,6 @@
 {
-  "version": "1.4.0",
-  "notes": "- Màn hình chính chia ô, mỗi tính năng một màn hình riêng, có nút quay lại. Bỏ thanh tab dưới chân.\n- Mục Ghi log: đặt tên theo tình huống, chọn xe, xem số khung và dung lượng khi đang ghi.\n- Mục Danh sách log: tìm theo tên, lọc theo xe và ngày, sắp xếp; phân tích, gửi, đổi tên, xóa ngay tại chỗ.\n- Nút Thử dây CAN: chỉ nghe, báo khi không có tin và gợi ý kiểm tra dây CAN-H, CAN-L bị đảo.\n- Phần mềm ESP32 vẫn là bản 1.2.0, không cần cài lại.",
-  "apk": "https://raw.githubusercontent.com/thanhbm31/vfix-can-logger-releases/main/apk/ThanhBui-CAN-Logger-1.4.0.apk",
-  "sha256": "e4652a8a1aee7c0c399f567fcb8c3b2ab4c3bc162f66896382021ad63665281f"
+  "version": "1.5.0",
+  "notes": "- ESP32 tự phát Wi-Fi (mặc định). Vẫn chọn được kiểu điện thoại phát, trong ô Kết nối, mục Ai phát Wi-Fi.\n- Cần cập nhật phần mềm ESP32 lên bản 1.3.0 trong ô Cập nhật. Lần đầu Android sẽ hỏi, hãy chọn mạng có tên CANBOX.\n- App vẫn dùng 4G để tải bản mới khi đang nối Wi-Fi của ESP32.\n- Bluetooth luôn bật, nên đổi kiểu Wi-Fi hay quên mật khẩu thì app vẫn vào được mạch.",
+  "apk": "https://raw.githubusercontent.com/thanhbm31/vfix-can-logger-releases/main/apk/ThanhBui-CAN-Logger-1.5.0.apk",
+  "sha256": "6baf18295af10ae40cefbb5e21e59e44ac294316a182414e169ddb8c77559d2f"
 }
