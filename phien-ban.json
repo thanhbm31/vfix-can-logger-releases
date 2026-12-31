@@ -1,6 +1,6 @@
 {
-  "version": "1.1.0",
-  "notes": "- Bỏ toàn bộ số liệu giả lập, chỉ còn tình trạng và thông số kết nối Wi-Fi với ESP32.\n- Thêm thẻ Cập nhật: app tự tìm, tải và cài bản mới.\n- Kèm phần mềm ESP32 bản 1.1.0, cài thẳng từ app.",
-  "apk": "https://raw.githubusercontent.com/thanhbm31/vfix-can-logger-releases/main/apk/ThanhBui-CAN-Logger-1.1.0.apk",
-  "sha256": "c2e9141720b3acd498f249e65eed6f80b8b680d16247e2553cf30e616c6be56c"
+  "version": "1.1.1",
+  "notes": "- Sửa lỗi ESP32 tự ngắt Wi-Fi khi đang nhận dữ liệu, làm cập nhật bị dừng.\n- App tự chuyển sang Bluetooth khi cập nhật bo đang chạy bản cũ, và tự gửi lại nếu mất kết nối.\n- Khi kết nối bị báo kém, app nói rõ lý do và số dBm.\n- Kèm phần mềm ESP32 bản 1.1.1.",
+  "apk": "https://raw.githubusercontent.com/thanhbm31/vfix-can-logger-releases/main/apk/ThanhBui-CAN-Logger-1.1.1.apk",
+  "sha256": "7b89d2f86af27a240bbb38ccec1c909f00b058d127f53f81af78d3a1b7ba8c7d"
 }
