@@ -1,6 +1,6 @@
 {
-  "version": "1.1.1",
-  "notes": "- Sửa lỗi ESP32 tự ngắt Wi-Fi khi đang nhận dữ liệu, làm cập nhật bị dừng.\n- App tự chuyển sang Bluetooth khi cập nhật bo đang chạy bản cũ, và tự gửi lại nếu mất kết nối.\n- Khi kết nối bị báo kém, app nói rõ lý do và số dBm.\n- Kèm phần mềm ESP32 bản 1.1.1.",
-  "apk": "https://raw.githubusercontent.com/thanhbm31/vfix-can-logger-releases/main/apk/ThanhBui-CAN-Logger-1.1.1.apk",
-  "sha256": "7b89d2f86af27a240bbb38ccec1c909f00b058d127f53f81af78d3a1b7ba8c7d"
+  "version": "1.2.0",
+  "notes": "- Thẻ mới Phân tích log: chọn file log của VF 3 hoặc Limo Green, app liệt kê xe đã làm gì theo thời gian.\n- Mỗi hành vi có ghi mức tin cậy. Mã CAN chưa biết nghĩa thì app bỏ qua, không đoán.\n- Cần nhập mã mở khóa một lần.\n- Phần mềm ESP32 không đổi, vẫn là bản 1.1.1.",
+  "apk": "https://raw.githubusercontent.com/thanhbm31/vfix-can-logger-releases/main/apk/ThanhBui-CAN-Logger-1.2.0.apk",
+  "sha256": "ed3856626d543049c3ce27de56162da74239b1a572986ee4ba8fb665252a0c98"
 }

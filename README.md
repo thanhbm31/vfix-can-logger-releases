@@ -7,3 +7,5 @@ Kho này chỉ lưu file cài của app Android ThanhBui CAN Logger. App tự t�
 - Phần mềm cho mạch ESP32-S3 đi kèm sẵn trong app.
 
 File `phien-ban.json` cho app biết bản mới nhất là bản nào và tải ở đâu. Mỗi file `.apk` phải ký cùng khóa với bản trước. Không đưa mật khẩu Wi-Fi hay khóa ký lên kho này.
+
+File `bang-ma.cbt` là dữ liệu đã mã hóa cho thẻ Phân tích log. App cần mã mở khóa để đọc.
