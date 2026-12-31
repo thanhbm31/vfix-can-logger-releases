@@ -1,6 +1,6 @@
 {
-  "version": "1.2.0",
-  "notes": "- Thẻ mới Phân tích log: chọn file log của VF 3 hoặc Limo Green, app liệt kê xe đã làm gì theo thời gian.\n- Mỗi hành vi có ghi mức tin cậy. Mã CAN chưa biết nghĩa thì app bỏ qua, không đoán.\n- Cần nhập mã mở khóa một lần.\n- Phần mềm ESP32 không đổi, vẫn là bản 1.1.1.",
-  "apk": "https://raw.githubusercontent.com/thanhbm31/vfix-can-logger-releases/main/apk/ThanhBui-CAN-Logger-1.2.0.apk",
-  "sha256": "ed3856626d543049c3ce27de56162da74239b1a572986ee4ba8fb665252a0c98"
+  "version": "1.3.0",
+  "notes": "- Thẻ mới Hỏi BMS cho VF 3: ESP32 hỏi hộp pin các số như SOH, SOC, áp cell và ghi log toàn bộ CAN cùng lúc.\n- ESP32 chỉ gửi lệnh đọc, chỉ khi xe đứng yên, và tự về chế độ chỉ nghe khi xong hoặc khi có lỗi.\n- Cần cài phần mềm ESP32 bản 1.2.0 ở thẻ Cập nhật.\n- Chưa thử trên xe thật. Số liệu BMS chưa được xác nhận.",
+  "apk": "https://raw.githubusercontent.com/thanhbm31/vfix-can-logger-releases/main/apk/ThanhBui-CAN-Logger-1.3.0.apk",
+  "sha256": "281664948f93110cc5fb70648fc44a74a8e0ec5f42f4d58dba263da4a497681c"
 }
