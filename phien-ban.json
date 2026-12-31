@@ -1,6 +1,6 @@
 {
-  "version": "1.3.0",
-  "notes": "- Thẻ mới Hỏi BMS cho VF 3: ESP32 hỏi hộp pin các số như SOH, SOC, áp cell và ghi log toàn bộ CAN cùng lúc.\n- ESP32 chỉ gửi lệnh đọc, chỉ khi xe đứng yên, và tự về chế độ chỉ nghe khi xong hoặc khi có lỗi.\n- Cần cài phần mềm ESP32 bản 1.2.0 ở thẻ Cập nhật.\n- Chưa thử trên xe thật. Số liệu BMS chưa được xác nhận.",
-  "apk": "https://raw.githubusercontent.com/thanhbm31/vfix-can-logger-releases/main/apk/ThanhBui-CAN-Logger-1.3.0.apk",
-  "sha256": "281664948f93110cc5fb70648fc44a74a8e0ec5f42f4d58dba263da4a497681c"
+  "version": "1.3.1",
+  "notes": "- Phân tích log: báo lúc nào có lượt hỏi đáp với BMS và có bao nhiêu câu.\n- Đọc đúng mã phần cứng và mã phần mềm của hộp pin VF 3.\n- Báo rõ hơn khi ESP32 ngừng hỏi vì BMS đang được hỏi từ nơi khác.\n- Phần mềm ESP32 vẫn là bản 1.2.0, không cần cài lại.",
+  "apk": "https://raw.githubusercontent.com/thanhbm31/vfix-can-logger-releases/main/apk/ThanhBui-CAN-Logger-1.3.1.apk",
+  "sha256": "45144105f1237749e98c31aa57dac44a8a038716dfdf8f6b42ea4159a962684c"
 }
