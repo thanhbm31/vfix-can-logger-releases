@@ -1,6 +1,6 @@
 {
-  "version": "1.5.0",
-  "notes": "- ESP32 tự phát Wi-Fi (mặc định). Vẫn chọn được kiểu điện thoại phát, trong ô Kết nối, mục Ai phát Wi-Fi.\n- Cần cập nhật phần mềm ESP32 lên bản 1.3.0 trong ô Cập nhật. Lần đầu Android sẽ hỏi, hãy chọn mạng có tên CANBOX.\n- App vẫn dùng 4G để tải bản mới khi đang nối Wi-Fi của ESP32.\n- Bluetooth luôn bật, nên đổi kiểu Wi-Fi hay quên mật khẩu thì app vẫn vào được mạch.",
-  "apk": "https://raw.githubusercontent.com/thanhbm31/vfix-can-logger-releases/main/apk/ThanhBui-CAN-Logger-1.5.0.apk",
-  "sha256": "6baf18295af10ae40cefbb5e21e59e44ac294316a182414e169ddb8c77559d2f"
+  "version": "1.6.0",
+  "notes": "Phân tích log cho biết xe tự kích hoạt tính năng gì: Auto Hold kèm độ dốc, chống trượt, tự khóa cửa, tự kéo phanh tay. Thêm nhận định cảnh báo dây an toàn.",
+  "apk": "https://raw.githubusercontent.com/thanhbm31/vfix-can-logger-releases/main/apk/ThanhBui-CAN-Logger-1.6.0.apk",
+  "sha256": "0c2ef8d109967c6d1a98d52dd5aa64c552fd36d595e07d8d21946d8a51753d8d"
 }
